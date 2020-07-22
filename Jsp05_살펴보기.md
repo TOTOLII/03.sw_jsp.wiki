@@ -9,11 +9,11 @@
   예) 어느 홈페이지에서 로그인 페이지 > ID, PW입력 로그인 시도 (request 객체에 실어져 전달 됨) > 서버로 전달       
       서버에서는 DB를 조회하여 값을 내놓음 > 회원이 맞으면 로그인 후 페이지 산출 (response 객체에 실어 전달함) > 로그인 후 화면 출력    
           
-      HttpServletReques 요청처리변수명, HttpSErvletREsponse 응답처리변수명으로 사용    
-      응답처리변수명.setContentType("text/html"); 응답을 할때 컨텐츠 타입을 지정    
+      HttpServletReques request, HttpSErvletResponse response    
+      response.setContentType("text/html"); 응답을 할때 컨텐츠 타입을 지정    
       Servlet의 경우 자바파일이므로 Html 코드가 없다.     
       따라서 Write라는 스트림을 만들어 준다. 형식은 아래와 같다.   
-      PrintWriter 변수명 = 응답처리 변수명.getWriter();    
+      PrintWriter 변수명 = response.getWriter();    
       Writer.println("<html>"); 등과 같은 html 옵션을 일일이 써줘야 한다.    
          
 * Get & Post 방식    
